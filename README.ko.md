@@ -47,6 +47,9 @@ Phaser와 TypeScript로 만든 중세 판타지 자동 전투 디펜스 게임�
 **[CeliFlow](https://github.com/Kor-Fresh/CeliFlow-Releases/releases/latest)** · Windows x64  
 같은 Wi-Fi에서 아이폰 Safari로 영상을 PC에 보낼 수 있습니다. 한 프레임씩 앞뒤로 살펴보며 화면에 선을 그리고, 메모를 남긴 장면으로 다시 이동할 수 있습니다.
 
+**[Fresh Web Editor](https://github.com/Kor-Fresh/fresh-web-editor)** · JavaScript / React / Vue 3
+문서 서식을 지정하고 표를 편집할 수 있는 한국어 웹 에디터입니다. [React 예제](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/react)와 [Vue 예제](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/vue)에서 본문을 편집하고 **저장하기**를 누르면 HTML 코드를 바로 확인할 수 있습니다.
+
 ## 개발 중인 iOS 앱
 
 **Celi** · App Store 출시 준비 중  

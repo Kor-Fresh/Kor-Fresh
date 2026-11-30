@@ -47,6 +47,9 @@ Organize account details into cards, copy individual values, and save changes to
 **[CeliFlow](https://github.com/Kor-Fresh/CeliFlow-Releases/releases/latest)** · Windows x64  
 Send videos from iPhone Safari to your PC over Wi-Fi. Step through each frame, draw on the image, and save notes that take you back to the same moment.
 
+**[Fresh Web Editor](https://github.com/Kor-Fresh/fresh-web-editor)** · JavaScript / React / Vue 3
+A Korean-language rich text editor for formatting documents and editing tables. Try the [React example](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/react) or [Vue example](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/vue) and click **저장하기** (Save) to see the HTML for your edits.
+
 ## iOS apps in development
 
 **Celi** · Preparing for App Store release  
