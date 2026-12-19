@@ -1,23 +1,65 @@
-[한국어로 보기](./README.ko.md)
+[한국어로 보기](./README.ko.md)　·　**[Download apps](https://github.com/Kor-Fresh/Fresh-Releases)**　·　[Version history](https://github.com/Kor-Fresh/Fresh-Releases/releases)
 
 ![KORFRESH wordmark beside a mint keycap and an ivory dial](assets/korfresh-banner.png)
 
 # Hi, I’m KORFRESH.
 
-I’m a full-stack developer leading an IT team, now in my tenth year of team leadership. My work spans frontend, backend, and DevOps, as well as desktop applications and embedded systems. Working across those areas helps me move quickly and keep several projects moving at once.
+I’m a full-stack developer in my tenth year of leading an IT team. I work across web services, desktop apps, mobile devices and embedded systems.
 
-I keep learning by building tools I want to use. Sometimes that starts with a game setting I’m tired of changing by hand. Other times it’s an everyday task I’ve repeated one time too many.
+Most of my projects start with something I want to do myself. I wanted to pause a video on exactly the right frame, so I built CeliFlow. For a game of pretend shop, I turned a payment terminal into a toy cash register.
+
+## [Fresh Releases](https://github.com/Kor-Fresh/Fresh-Releases)
+
+Get the latest build for each app in one place. Select a project below for screenshots, setup instructions and update notes.
+
+| App | Platform | What you can do |
+| --- | --- | --- |
+| **[CeliFlow](https://github.com/Kor-Fresh/Fresh-Releases/blob/main/docs/celiflow/README.md)** | Windows x64 | Bring in clips from iPhone Safari over Wi-Fi, loop a movement and mark individual frames with drawings and notes. |
+| **[AION2 Config Switcher](https://github.com/Kor-Fresh/Fresh-Releases/blob/main/docs/aion2configswitcher/README.md)** | Windows x64 | Preview graphics presets for your PC and apply them to `Engine.ini`. Back up the file first. |
+| **[Keyro](https://github.com/Kor-Fresh/Fresh-Releases/blob/main/docs/keyro/README.md)** | Windows x64 · macOS Apple silicon | Arrange accounts as cards, copy individual fields and save to JSON. Review the guide’s storage and sharing notes before using real credentials. |
+| **[Fresh Kids Pay](https://github.com/Kor-Fresh/Fresh-Releases/blob/main/docs/fresh-kids-pay/README.md)** | Android 11+ · ARM64 | Run a pretend checkout with six voices, play money and optional face and signature checks. Developer-signed APK. |
+| **[CeliQ](https://github.com/Kor-Fresh/Fresh-Releases/blob/main/docs/celiq/README.md)** | iPhone · iOS 17+ | Play offline quizzes, memory games and Avatar 99. The unsigned IPA requires signing before installation. |
+
+| [CeliFlow](https://github.com/Kor-Fresh/Fresh-Releases/blob/main/docs/celiflow/README.md) | [Keyro](https://github.com/Kor-Fresh/Fresh-Releases/blob/main/docs/keyro/README.md) |
+|:---:|:---:|
+| [![CeliFlow frame stepping and looping](https://raw.githubusercontent.com/Kor-Fresh/Fresh-Releases/main/docs/celiflow/docs/media/frame-review.gif)](https://github.com/Kor-Fresh/Fresh-Releases/blob/main/docs/celiflow/README.md) | [![Keyro dashboard with sample accounts](https://raw.githubusercontent.com/Kor-Fresh/Fresh-Releases/main/docs/keyro/media/dashboard.png)](https://github.com/Kor-Fresh/Fresh-Releases/blob/main/docs/keyro/README.md) |
+
+## Developer tools
+
+### [Fresh Agent Center](https://github.com/Kor-Fresh/fresh-agent-center)
+
+A Windows dashboard for local Codex sessions. Follow the setup guide, see which agents are working on a task and revisit the conversation behind each update.
+
+[![Fresh Agent Center monitor with sample activity](https://raw.githubusercontent.com/Kor-Fresh/fresh-agent-center/main/docs/images/monitor.png)](https://github.com/Kor-Fresh/fresh-agent-center)
+
+**[Fresh Web Editor](https://github.com/Kor-Fresh/fresh-web-editor)** · A Korean-language rich text editor with table and image controls. Try the [React example](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/react) or [Vue 3 example](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/vue).
+
+**[Fzip](https://github.com/Kor-Fresh/Fzip)** · Create archives and extract several file formats with a free [Windows x64 download](https://github.com/Kor-Fresh/Fzip/releases/latest).
+
+## [Runehold](https://tegtt.me/)
+
+A medieval fantasy defense game built with Phaser and TypeScript. Pick your first hero, defend a cottage and recruit companions as you fight through 20 stages.
+
+[![A warrior defending the cottage in Runehold](assets/rune-hold-gameplay.jpg)](https://tegtt.me/)
+
+**[Play in your browser →](https://tegtt.me/)**
+
+## iPhone projects in development
+
+**Celi** · A family map with arrival and departure alerts and a view of the day’s routes. Built with SwiftUI, MapKit, Core Location and CloudKit.
+
+**CeliPad** · Use an iPhone as a Bluetooth trackpad for a Mac or a Wi-Fi remote for TiVo Stream 4K. Scroll with two fingers, launch Mac apps and enter Korean search terms on the TV.
 
 ## Tech stack
 
-**Languages**  
-<img src="assets/icons/python.svg" width="20" height="20" alt=""> Python &nbsp; <img src="assets/icons/php.svg" width="20" height="20" alt=""> PHP &nbsp; <img src="assets/icons/javascript.svg" width="20" height="20" alt=""> JavaScript &nbsp; <img src="assets/icons/typescript.svg" width="20" height="20" alt=""> TypeScript &nbsp; <img src="assets/icons/csharp.svg" width="20" height="20" alt=""> C# &nbsp; Swift &nbsp; Rust
+**Languages**
+<img src="assets/icons/python.svg" width="20" height="20" alt=""> Python &nbsp; <img src="assets/icons/php.svg" width="20" height="20" alt=""> PHP &nbsp; <img src="assets/icons/javascript.svg" width="20" height="20" alt=""> JavaScript &nbsp; <img src="assets/icons/typescript.svg" width="20" height="20" alt=""> TypeScript &nbsp; <img src="assets/icons/csharp.svg" width="20" height="20" alt=""> C# &nbsp; Swift &nbsp; Rust &nbsp; Java &nbsp; Go
 
 | Area | Technologies |
 | --- | --- |
 | Frontend | <img src="assets/icons/vuejs.svg" width="20" height="20" alt=""> Vue · <img src="assets/icons/react.svg" width="20" height="20" alt=""> React · <img src="assets/icons/typescript.svg" width="20" height="20" alt=""> TypeScript |
 | Backend & APIs | <img src="assets/icons/php.svg" width="20" height="20" alt=""> PHP · <img src="assets/icons/python.svg" width="20" height="20" alt=""> Python (<img src="assets/icons/django.svg" width="20" height="20" alt=""> Django, <img src="assets/icons/flask.svg" width="20" height="20" alt=""> Flask) · REST APIs · WebSocket |
-| Mobile | <img src="assets/icons/react.svg" width="20" height="20" alt=""> React Native · NativeScript-Vue (Android & iOS) · SwiftUI · UIKit · Core Bluetooth · Network.framework |
+| Mobile | <img src="assets/icons/react.svg" width="20" height="20" alt=""> Android (Java) · SwiftData · SpriteKit · React Native · NativeScript-Vue (Android & iOS) · SwiftUI · UIKit · Core Bluetooth · Network.framework |
 | Desktop | <img src="assets/icons/csharp.svg" width="20" height="20" alt=""> C# · <img src="assets/icons/dotnetcore.svg" width="20" height="20" alt=""> .NET · <img src="assets/icons/electron.svg" width="20" height="20" alt=""> Electron · SwiftUI (macOS) · Rust (Tokio, btleplug, Enigo) |
 | Databases | <img src="assets/icons/mysql.svg" width="20" height="20" alt=""> MySQL · <img src="assets/icons/mariadb.svg" width="20" height="20" alt=""> MariaDB · <img src="assets/icons/postgresql.svg" width="20" height="20" alt=""> PostgreSQL · <img src="assets/icons/sqlite.svg" width="20" height="20" alt=""> SQLite · <img src="assets/icons/microsoftsqlserver.svg" width="20" height="20" alt=""> SQL Server · <img src="assets/icons/oracle.svg" width="20" height="20" alt=""> Oracle Database |
 | Cache | <img src="assets/icons/redis.svg" width="20" height="20" alt=""> Redis |
@@ -25,38 +67,3 @@ I keep learning by building tools I want to use. Sometimes that starts with a ga
 | Cloud | <img src="assets/icons/aws.svg" width="20" height="20" alt=""> AWS (EC2, S3, RDS, Lambda, ECS) |
 | Version control & delivery | <img src="assets/icons/git.svg" width="20" height="20" alt=""> Git · <img src="assets/icons/docker.svg" width="20" height="20" alt=""> Docker · <img src="assets/icons/githubactions.svg" width="20" height="20" alt=""> GitHub Actions · <img src="assets/icons/jenkins.svg" width="20" height="20" alt=""> Jenkins |
 | Testing | <img src="assets/icons/jest.svg" width="20" height="20" alt=""> Jest |
-
-## Games and tools
-
-### Rune Hold
-
-A medieval fantasy auto-battler I built with Phaser and TypeScript. Choose your first hero, defend a cottage from waves of monsters, and recruit companions as you turn it into a fortress.
-
-[![Stage 1 of Rune Hold: a warrior defends the cottage as monsters approach](assets/rune-hold-gameplay.jpg)](https://tegtt.me/)
-
-**[Play Rune Hold in your browser →](https://tegtt.me/)**
-
-**[AION2 Config Switcher](https://github.com/Kor-Fresh/Aion2ConfigSwitcherRelease)** · Windows  
-Switch AION2 settings without hunting down `Engine.ini`. The app finds the file and applies the preset you choose for your PC.
-
-**[Keyro](https://github.com/Kor-Fresh/Keyro-Releases)** · Windows x64 & Apple Silicon  
-Organize account details into cards, copy individual values, and save changes to a JSON file. Both platforms have downloadable builds.
-
-**[Fzip](https://github.com/Kor-Fresh/Fzip)** · A free Windows x64 app for compressing files and folders and extracting archives in multiple formats.
-
-**[CeliFlow](https://github.com/Kor-Fresh/CeliFlow-Releases/releases/latest)** · Windows x64  
-Send videos from iPhone Safari to your PC over Wi-Fi. Step through each frame, draw on the image, and save notes that take you back to the same moment.
-
-**[Fresh Web Editor](https://github.com/Kor-Fresh/fresh-web-editor)** · JavaScript / React / Vue 3
-A Korean-language rich text editor for formatting documents and editing tables. Try the [React example](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/react) or [Vue example](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/vue) and click **저장하기** (Save) to see the HTML for your edits.
-
-## iOS apps in development
-
-**Celi** · Preparing for App Store release  
-A family location-sharing app for iPhone. Families can see each other on a map, get alerts when someone arrives at or leaves a saved place, and review the day’s routes. Built with **Swift** and **SwiftUI**, using **MapKit** for maps, **Core Location** for location updates, and **CloudKit** to share data across family devices.
-
-**CeliQ** · Preparing for App Store release  
-An offline collection of educational mini-games for children in grades 1–6, playable on iPhone and iPad. Built with **Swift**, using **SwiftUI** for the interface, **SpriteKit** for the games, and **SwiftData** for local storage.
-
-**CeliPad** · In development  
-Use an iPhone as a Bluetooth trackpad for a Mac or a Wi-Fi remote for a TiVo Stream 4K. Scroll with two fingers and launch Mac apps from the stream deck, or navigate TiVo menus and enter Korean search terms. The iPhone app uses **SwiftUI** and **Core Bluetooth**, and the Mac receiver combines **Rust** with a **SwiftUI** interface.
