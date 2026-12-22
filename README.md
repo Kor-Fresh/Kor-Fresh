@@ -26,12 +26,6 @@ Get the latest build for each app in one place. Select a project below for scree
 
 ## Developer tools
 
-### [Fresh Agent Center](https://github.com/Kor-Fresh/fresh-agent-center)
-
-A Windows dashboard for local Codex sessions. Follow the setup guide, see which agents are working on a task and revisit the conversation behind each update.
-
-[![Fresh Agent Center monitor with sample activity](https://raw.githubusercontent.com/Kor-Fresh/fresh-agent-center/main/docs/images/monitor.png)](https://github.com/Kor-Fresh/fresh-agent-center)
-
 **[Fresh Web Editor](https://github.com/Kor-Fresh/fresh-web-editor)** · A Korean-language rich text editor with table and image controls. Try the [React example](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/react) or [Vue 3 example](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/vue).
 
 **[Fzip](https://github.com/Kor-Fresh/Fzip)** · Create archives and extract several file formats with a free [Windows x64 download](https://github.com/Kor-Fresh/Fzip/releases/latest).

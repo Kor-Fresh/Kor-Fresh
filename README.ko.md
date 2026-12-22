@@ -26,12 +26,6 @@
 
 ## 개발 도구와 유틸리티
 
-### [Fresh Agent Center](https://github.com/Kor-Fresh/fresh-agent-center/blob/main/README.ko.md)
-
-Windows에서 로컬 Codex 작업을 살펴보는 대시보드입니다. 초기 설정을 마친 뒤 작업에 참여한 에이전트와 진행 상황을 확인하고, 각 보고가 나온 대화로 돌아갈 수 있습니다.
-
-[![Fresh Agent Center 모니터 예시 화면](https://raw.githubusercontent.com/Kor-Fresh/fresh-agent-center/main/docs/images/monitor.png)](https://github.com/Kor-Fresh/fresh-agent-center/blob/main/README.ko.md)
-
 **[Fresh Web Editor](https://github.com/Kor-Fresh/fresh-web-editor)** · 문서 서식과 표, 이미지를 편집하는 한국어 웹 에디터입니다. [React 예제](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/react)와 [Vue 3 예제](https://github.com/Kor-Fresh/fresh-web-editor/tree/main/examples/vue)에서 연동 방법을 볼 수 있습니다.
 
 **[Fzip](https://github.com/Kor-Fresh/Fzip)** · 파일과 폴더를 압축하고 여러 형식의 압축을 푸는 무료 프로그램입니다. [Windows x64 다운로드](https://github.com/Kor-Fresh/Fzip/releases/latest)
